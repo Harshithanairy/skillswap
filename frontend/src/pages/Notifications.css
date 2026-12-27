@@ -1,0 +1,198 @@
+.notifs-page {
+  min-height: 100vh;
+  padding: calc(var(--nav-h) + 32px) 24px 48px;
+}
+
+.notifs-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.notifs-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.notifs-header h1 {
+  font-size: 28px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(135deg, var(--text) 0%, var(--primary-light) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.unread-count-badge {
+  font-size: 13px;
+  font-weight: 700;
+  background: var(--accent);
+  color: white;
+  padding: 2px 10px;
+  border-radius: 100px;
+  -webkit-text-fill-color: white;
+}
+
+.notifs-header p { font-size: 14px; color: var(--text3); margin-top: 4px; }
+
+/* Filter pills */
+.notif-filters { display: flex; gap: 8px; }
+
+.filter-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 100px;
+  border: 1px solid var(--border2);
+  background: var(--surface);
+  color: var(--text3);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+  font-family: var(--font-body);
+}
+
+.filter-pill:hover { color: var(--text); border-color: var(--border2); }
+.filter-pill.active { background: rgba(124,111,254,0.12); border-color: rgba(124,111,254,0.35); color: var(--primary-light); }
+
+.filter-pill span {
+  background: var(--surface2);
+  border-radius: 100px;
+  padding: 1px 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.filter-pill.active span {
+  background: rgba(124,111,254,0.2);
+}
+
+/* Notification list */
+.notifs-list { display: flex; flex-direction: column; gap: 20px; }
+
+.notif-group { display: flex; flex-direction: column; gap: 2px; }
+
+.notif-group-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text3);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0 4px 8px;
+  font-family: var(--font-display);
+}
+
+.notif-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: var(--radius);
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.notif-row:hover {
+  border-color: var(--border2);
+  background: var(--surface);
+  transform: translateX(4px);
+}
+
+.notif-row.unread {
+  border-color: rgba(124,111,254,0.2);
+  background: rgba(124,111,254,0.04);
+}
+
+.notif-row.unread:hover {
+  border-color: rgba(124,111,254,0.35);
+  background: rgba(124,111,254,0.08);
+}
+
+.notif-row-icon {
+  font-size: 22px;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.notif-row.unread .notif-row-icon {
+  background: rgba(124,111,254,0.1);
+  border-color: rgba(124,111,254,0.25);
+}
+
+.notif-row-body { flex: 1; min-width: 0; }
+
+.notif-row-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+.notif-row-msg {
+  font-size: 13px;
+  color: var(--text3);
+  margin-top: 4px;
+  line-height: 1.5;
+}
+
+.notif-row-time {
+  font-size: 11px;
+  color: var(--text3);
+  margin-top: 6px;
+  opacity: 0.7;
+}
+
+.notif-row-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.unread-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--primary);
+  box-shadow: 0 0 8px var(--primary);
+  flex-shrink: 0;
+}
+
+.delete-notif-btn {
+  opacity: 0;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--text3);
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.notif-row:hover .delete-notif-btn { opacity: 1; }
+.delete-notif-btn:hover { background: rgba(255,107,107,0.15); color: var(--accent); border-color: rgba(255,107,107,0.3); }

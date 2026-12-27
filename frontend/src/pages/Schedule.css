@@ -1,0 +1,197 @@
+.schedule-page {
+  min-height: 100vh;
+  padding: calc(var(--nav-h) + 32px) 24px 48px;
+}
+
+.schedule-inner {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.schedule-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.schedule-header h1 {
+  font-size: 28px;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--text) 0%, var(--accent3) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.schedule-header p { font-size: 14px; color: var(--text3); margin-top: 4px; }
+
+/* Today alert */
+.today-alert {
+  background: rgba(6,214,160,0.06);
+  border: 1px solid rgba(6,214,160,0.2);
+  border-radius: var(--radius-lg);
+  padding: 20px 24px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.today-alert-icon { font-size: 32px; flex-shrink: 0; }
+
+.today-alert-body { flex: 1; }
+
+.today-alert-body h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent3);
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 12px;
+}
+
+.today-sessions-list { display: flex; flex-direction: column; gap: 8px; }
+
+.today-session-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.today-time {
+  font-size: 13px;
+  font-weight: 700;
+  font-family: 'Courier New', monospace;
+  color: var(--accent3);
+  background: rgba(6,214,160,0.1);
+  padding: 2px 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.today-title { font-size: 14px; font-weight: 600; color: var(--text); }
+.today-with { font-size: 13px; color: var(--text3); }
+.today-soon { font-size: 12px; font-weight: 700; color: var(--accent); background: rgba(255,107,107,0.1); padding: 2px 8px; border-radius: 6px; }
+
+/* Tabs */
+.schedule-tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 6px;
+}
+
+/* Session cards */
+.sessions-list { display: flex; flex-direction: column; gap: 14px; }
+
+.session-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: all 0.25s ease;
+}
+
+.session-card:hover { border-color: var(--border2); box-shadow: 0 4px 20px rgba(0,0,0,0.2); }
+
+.session-card.session-soon {
+  border-color: rgba(255,107,107,0.35);
+  box-shadow: 0 0 20px rgba(255,107,107,0.1);
+}
+
+.soon-banner {
+  background: rgba(255,107,107,0.12);
+  border-bottom: 1px solid rgba(255,107,107,0.2);
+  color: #ff8888;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 22px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.session-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 20px 22px 0;
+  gap: 12px;
+}
+
+.session-user { display: flex; align-items: flex-start; gap: 12px; }
+
+.session-with { font-size: 13px; color: var(--text3); }
+.session-with strong { color: var(--text); }
+
+.session-time-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--text3);
+  margin-top: 4px;
+}
+
+.session-status-badge {
+  padding: 4px 12px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.session-body {
+  padding: 14px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.session-title { font-size: 16px; font-weight: 700; color: var(--text); }
+.session-desc { font-size: 13px; color: var(--text3); line-height: 1.5; }
+
+.session-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 22px 18px;
+  border-top: 1px solid var(--border);
+  margin-top: 4px;
+}
+
+.countdown-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--surface);
+  border: 1px solid var(--border2);
+  color: var(--text2);
+  padding: 4px 12px;
+  border-radius: 100px;
+}
+
+.countdown-pill.urgent {
+  background: rgba(255,107,107,0.1);
+  border-color: rgba(255,107,107,0.3);
+  color: var(--accent);
+}
+
+.session-actions { display: flex; gap: 8px; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
