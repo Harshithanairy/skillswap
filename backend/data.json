@@ -1,0 +1,243 @@
+{
+  "users": [
+    {
+      "id": "d35010fb-9890-435f-98ce-49cac9b6512c",
+      "name": "Alex Rivera",
+      "email": "alex@example.com",
+      "password": "$2a$10$WlnLuDPcHatn2HrOU3imhOOZFpf.aqQHVnb3zJiokrHLvPXOmoWJq",
+      "avatar": null,
+      "bio": "Full-stack developer with 5 years of experience. Love building products.",
+      "location": "San Francisco, CA",
+      "skillsOffered": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "skillsWanted": [
+        "UI/UX Design",
+        "Figma",
+        "Motion Design"
+      ],
+      "rating": 4.8,
+      "reviewCount": 23,
+      "availability": "Weekends",
+      "joinedAt": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "id": "040abf63-a622-4a81-9d5e-1a83b4460d5b",
+      "name": "Priya Sharma",
+      "email": "priya@example.com",
+      "password": "$2a$10$WlnLuDPcHatn2HrOU3imhOOZFpf.aqQHVnb3zJiokrHLvPXOmoWJq",
+      "avatar": null,
+      "bio": "UX designer passionate about creating delightful digital experiences.",
+      "location": "New York, NY",
+      "skillsOffered": [
+        "UI/UX Design",
+        "Figma",
+        "User Research",
+        "Prototyping"
+      ],
+      "skillsWanted": [
+        "Python",
+        "Data Analysis",
+        "Machine Learning"
+      ],
+      "rating": 4.9,
+      "reviewCount": 41,
+      "availability": "Evenings",
+      "joinedAt": "2024-02-10T00:00:00.000Z"
+    },
+    {
+      "id": "3502504f-73cf-4267-9755-b9e7a4957a0c",
+      "name": "Marcus Chen",
+      "email": "marcus@example.com",
+      "password": "$2a$10$WlnLuDPcHatn2HrOU3imhOOZFpf.aqQHVnb3zJiokrHLvPXOmoWJq",
+      "avatar": null,
+      "bio": "Data scientist & ML engineer. Building intelligent systems for 7 years.",
+      "location": "Seattle, WA",
+      "skillsOffered": [
+        "Python",
+        "Machine Learning",
+        "Data Analysis",
+        "TensorFlow"
+      ],
+      "skillsWanted": [
+        "JavaScript",
+        "React",
+        "Mobile Development"
+      ],
+      "rating": 4.7,
+      "reviewCount": 18,
+      "availability": "Flexible",
+      "joinedAt": "2024-03-05T00:00:00.000Z"
+    },
+    {
+      "id": "41d76150-0b97-4896-aab2-182aaab7479f",
+      "name": "Sofia Torres",
+      "email": "sofia@example.com",
+      "password": "$2a$10$WlnLuDPcHatn2HrOU3imhOOZFpf.aqQHVnb3zJiokrHLvPXOmoWJq",
+      "avatar": null,
+      "bio": "Mobile developer specializing in iOS and cross-platform apps.",
+      "location": "Austin, TX",
+      "skillsOffered": [
+        "Swift",
+        "iOS Development",
+        "React Native",
+        "Flutter"
+      ],
+      "skillsWanted": [
+        "Backend Development",
+        "AWS",
+        "DevOps"
+      ],
+      "rating": 4.6,
+      "reviewCount": 31,
+      "availability": "Mornings",
+      "joinedAt": "2024-01-28T00:00:00.000Z"
+    },
+    {
+      "id": "6fdf780d-c217-48bc-8022-571ec8a0f42e",
+      "name": "James Okafor",
+      "email": "james@example.com",
+      "password": "$2a$10$WlnLuDPcHatn2HrOU3imhOOZFpf.aqQHVnb3zJiokrHLvPXOmoWJq",
+      "avatar": null,
+      "bio": "DevOps engineer and cloud architect. AWS certified solutions architect.",
+      "location": "Chicago, IL",
+      "skillsOffered": [
+        "AWS",
+        "DevOps",
+        "Docker",
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "skillsWanted": [
+        "Graphic Design",
+        "Video Editing",
+        "Photography"
+      ],
+      "rating": 4.9,
+      "reviewCount": 56,
+      "availability": "Weekends",
+      "joinedAt": "2023-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "0ebdc454-5935-4fc0-818a-571ee28ac9bd",
+      "name": "Luna Park",
+      "email": "luna@example.com",
+      "password": "$2a$10$WlnLuDPcHatn2HrOU3imhOOZFpf.aqQHVnb3zJiokrHLvPXOmoWJq",
+      "avatar": null,
+      "bio": "Motion designer & video editor creating cinematic visual stories.",
+      "location": "Los Angeles, CA",
+      "skillsOffered": [
+        "Motion Design",
+        "Video Editing",
+        "After Effects",
+        "Premiere Pro"
+      ],
+      "skillsWanted": [
+        "Web Development",
+        "3D Modeling",
+        "Programming Basics"
+      ],
+      "rating": 5,
+      "reviewCount": 12,
+      "availability": "Evenings",
+      "joinedAt": "2024-04-01T00:00:00.000Z"
+    },
+    {
+      "id": "8478f800-373c-425d-b4d8-ce89b8a18eed",
+      "name": "Harshitha M Nairy",
+      "email": "harshithamnairy@gmail.com",
+      "password": "$2a$10$GEUZts3.j1otvu1LTmEKmeqZRblb7H.k3w4ReptGpShneu5DCZHmC",
+      "avatar": null,
+      "bio": "I am passionate student egar to learn and develop my skills",
+      "location": "",
+      "skillsOffered": [
+        "Python",
+        "UI/UX Design",
+        "machine learning"
+      ],
+      "skillsWanted": [
+        "TypeScript",
+        "Node.js",
+        "user research"
+      ],
+      "rating": 0,
+      "reviewCount": 0,
+      "availability": "Evenings",
+      "joinedAt": "2026-05-02T03:53:46.255Z"
+    },
+    {
+      "id": "33950927-bc53-4449-b28e-3464d1db48b7",
+      "name": "Hello World",
+      "email": "hello@gmail.com",
+      "password": "$2a$10$dnrdLPKfb.8faWXhy164TuAwtojmBJCb5qNHfOQ2MPkqcCSZ273cu",
+      "avatar": null,
+      "bio": "",
+      "location": "",
+      "skillsOffered": [],
+      "skillsWanted": [],
+      "rating": 0,
+      "reviewCount": 0,
+      "availability": "Flexible",
+      "joinedAt": "2026-08-11T13:36:14.103Z"
+    }
+  ],
+  "requests": [
+    {
+      "id": "9bb4fb3a-995d-46d3-bd81-a15b86a3827b",
+      "fromUserId": "8478f800-373c-425d-b4d8-ce89b8a18eed",
+      "toUserId": "040abf63-a622-4a81-9d5e-1a83b4460d5b",
+      "mySkill": "machine learning",
+      "theirSkill": "User Research",
+      "message": "",
+      "status": "accepted",
+      "createdAt": "2026-05-02T03:58:41.794Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "5ca48bbe-849a-46a2-8f7e-ac3fd0390117",
+      "conversationId": "d12339ee-d4fd-4606-8463-4f34c7ab51c8",
+      "senderId": "8478f800-373c-425d-b4d8-ce89b8a18eed",
+      "content": "hi",
+      "read": true,
+      "createdAt": "2026-05-02T13:55:19.269Z"
+    },
+    {
+      "id": "b1879992-b4bd-4dbe-b862-be751231270c",
+      "conversationId": "d12339ee-d4fd-4606-8463-4f34c7ab51c8",
+      "senderId": "8478f800-373c-425d-b4d8-ce89b8a18eed",
+      "content": "when to have a session",
+      "read": true,
+      "createdAt": "2026-05-02T13:55:47.396Z"
+    },
+    {
+      "id": "590779cc-eb78-452c-bc9e-c275b123aa96",
+      "conversationId": "d12339ee-d4fd-4606-8463-4f34c7ab51c8",
+      "senderId": "040abf63-a622-4a81-9d5e-1a83b4460d5b",
+      "content": "we can have the session on 7:00pm",
+      "read": true,
+      "createdAt": "2026-05-05T01:51:15.171Z"
+    },
+    {
+      "id": "b0fea08d-ef8b-4215-afa3-e73330074169",
+      "conversationId": "d12339ee-d4fd-4606-8463-4f34c7ab51c8",
+      "senderId": "040abf63-a622-4a81-9d5e-1a83b4460d5b",
+      "content": "[voice:voice_1777945898392]",
+      "read": true,
+      "createdAt": "2026-05-05T01:51:38.394Z"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "d12339ee-d4fd-4606-8463-4f34c7ab51c8",
+      "user1Id": "8478f800-373c-425d-b4d8-ce89b8a18eed",
+      "user2Id": "040abf63-a622-4a81-9d5e-1a83b4460d5b",
+      "createdAt": "2026-05-02T04:01:28.022Z"
+    }
+  ],
+  "notifications": [],
+  "sessions": []
+}
